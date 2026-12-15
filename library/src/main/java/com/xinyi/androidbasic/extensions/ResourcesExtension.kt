@@ -2,10 +2,13 @@ package com.xinyi.androidbasic.extensions
 
 import android.graphics.Typeface
 import android.graphics.drawable.Drawable
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
 import androidx.annotation.ColorRes
 import androidx.annotation.DrawableRes
 import androidx.annotation.FontRes
 import androidx.annotation.StringRes
+import androidx.annotation.AnyRes
 import androidx.core.content.ContextCompat
 import androidx.core.content.res.ResourcesCompat
 import com.xinyi.androidbasic.app.AppContext
@@ -58,5 +61,16 @@ object ResourcesExtension {
     @JvmStatic
     fun @receiver:FontRes Int.getFont(): Typeface? {
         return ResourcesCompat.getFont(AppContext.sApplication, this)
+    }
+
+    /**
+     * 通过资源 ID 解码 Bitmap
+     */
+    @JvmStatic
+    fun @receiver:AnyRes Int.decodeBitmap(): Bitmap? {
+        return BitmapFactory.decodeResource(
+            AppContext.sApplication.resources,
+            this
+        )
     }
 }

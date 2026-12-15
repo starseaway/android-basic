@@ -7,7 +7,6 @@ import android.util.AttributeSet
 import android.widget.FrameLayout
 import androidx.annotation.CallSuper
 import com.xinyi.androidbasic.action.ActivityAction
-import com.xinyi.androidbasic.action.ClickAction
 import com.xinyi.beehive.core.ThreadHandler
 import com.xinyi.beehive.proxy.ThreadHandlerProxy
 
@@ -19,7 +18,7 @@ import com.xinyi.beehive.proxy.ThreadHandlerProxy
  * @author 新一
  * @date 2024/10/8 9:03
  */
-abstract class BaseFrameLayout : FrameLayout, Handler.Callback, ActivityAction, ThreadHandlerProxy, ClickAction {
+abstract class BaseFrameLayout : FrameLayout, Handler.Callback, ActivityAction, ThreadHandlerProxy {
 
     /**
      * 是否已完成初始化

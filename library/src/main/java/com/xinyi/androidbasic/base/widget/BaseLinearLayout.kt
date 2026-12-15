@@ -19,7 +19,7 @@ import com.xinyi.beehive.proxy.ThreadHandlerProxy
  * @author 新一
  * @date 2024/10/8 9:14
  */
-abstract class BaseLinearLayout : LinearLayout, Handler.Callback, ActivityAction, ThreadHandlerProxy, ClickAction {
+abstract class BaseLinearLayout : LinearLayout, Handler.Callback, ActivityAction, ThreadHandlerProxy {
 
     /**
      * 是否已完成初始化
