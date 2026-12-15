@@ -4,7 +4,7 @@
   <img src="android-basic-logo.svg" width="500" alt="android-basic-logo">
 </div>
 
-![Version](https://img.shields.io/badge/version-2.5.0-blue)
+![Version](https://img.shields.io/badge/version-2.5.1-blue)
 ![License](https://img.shields.io/badge/license-Apache%202.0-green)
 ![API](https://img.shields.io/badge/API-19%2B-brightgreen)
 
@@ -58,13 +58,13 @@ maven {
 **Groovy**
 
 ```groovy
-implementation 'com.github.starseaway:android-basic:2.5.0'
+implementation 'com.github.starseaway:android-basic:2.5.1'
 ```
 
 **Kotlin**
 
 ```kotlin
-implementation("com.github.starseaway:android-basic:2.5.0")
+implementation("com.github.starseaway:android-basic:2.5.1")
 ```
 
 ### 3. 初始化模块
@@ -337,6 +337,9 @@ class SelectAdapter(context: Context?) : BaseViewBindingAdapter<SelectItem, Item
 ---
 
 ## 六、版本变更记录
+
+### V2.5.1 (2026-12-15)
+-♻️ cleanup: 清理冗余逻辑 / 无用代码 
 
 ### V2.5.0 (2026-11-18)
 - 🦄 refactor: 基于泛型解析 ViewBinding 类型，替代 namespace 路径推导
